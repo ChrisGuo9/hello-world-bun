@@ -1,0 +1,22 @@
+What did you ask Codex to build?
+I asked Codex to build a bun TypeScript hello world program.
+
+What file or files did Codex create?
+Codex created index.ts, package.json, and tsconfig.json.
+
+What Bun command did you use to run the program?
+I used 'bun start' command to run the program.
+
+Did Codex get it right the first time?
+Codex did get it right the first time.
+
+What did you have to change, fix, or ask again?
+I did not have to ask for any changes or fixes to fix the program from an error code.
+
+What extra feature did you add?
+I added the extra feature of asking the name of the user and giving a message of learning how to code.
+
+What part of the TypeScript code do you understand best?
+I believe the part of the TypeScript code that I understand the most is the beginning line of code of 'console.log' where it just prints out a message when the user types in 'bun start'
+What part still feels confusing?
+One part that still feels confusing would be how the system takes your input and sends another message according to the input.
